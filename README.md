@@ -132,9 +132,9 @@ http://localhost:5000
 
 ---
 
-### 🔹 Auth APIs
+# 📁 Auth APIs
 
-#### Register
+### 🔹 Register
 
 ```
 POST /auth/register
@@ -167,7 +167,7 @@ Response:
 
 ---
 
-#### Login
+### 🔹 Login
 
 ```
 POST /auth/login
@@ -198,7 +198,7 @@ Response:
 
 ---
 
-#### Logout
+### 🔹 Logout
 
 ```
 GET /auth/logout
@@ -215,7 +215,7 @@ Response:
 
 ---
 
-#### Verify
+### 🔹 Verify Token
 
 ```
 GET /auth/verifytoken
